@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env*
+*.npz
+*.log
+*.pt
+*.tmp
+results/
+.DS_Store
